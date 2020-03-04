@@ -1,7 +1,7 @@
 # Task 4.1 Distance Converter (4.5)
 | Reason| Deductions| Mark| Comment |
 |---|:-:|:-:|:-:
-| Documentation  |  0 |  4.5 | Missing screen shots |
+| Documentation  |  -0.5 |  4.5 | Missing screen shots |
 | Block Comments  |  0 |  4.5  | Good |
 | Poor Names  | 0  | 4.5   |  Good Naming |
 | Poor Layout  | 0  | 4.5  | Excellent Layout  |

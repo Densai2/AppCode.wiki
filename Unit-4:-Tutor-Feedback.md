@@ -11,7 +11,7 @@
 # Task 4.2/4.3 Distance Converter (4.5)
 | Reason| Deductions| Mark| Comment |
 |---|:-:|:-:|:-:
-| Documentation  |  0 |  4.5 | Missing screen shots |
+| Documentation  |  -0.5 |  4.5 | Missing screen shots |
 | Block Comments  |  0 |  4.5  | Good |
 | Poor Names  | 0  | 4.5   |  Good Naming |
 | Poor Layout  | 0  | 4.5  | Excellent Layout  |
@@ -21,11 +21,11 @@
 # Task 4.4 BMI Class (3.5)
 | Reason| Deductions| Mark| Comment |
 |---|:-:|:-:|:-:
-| Documentation  |  0 |  4.0 | Missing Documentation |
+| Documentation  |  -1.0 |  4.0 | Missing Documentation |
 | Block Comments  |  0 |  4.0  | Good |
 | Poor Names  | 0  | 4.0   |  Good Naming |
 | Poor Layout  | 0  | 4.0  | Excellent Layout  |
-| Poor Structure  | 0  | 3.5  | Single method too large  |
+| Poor Structure  | -0.5  | 3.5  | Single method too large  |
 | Code Not Working  | 0  | 3.5  | Code works fully  |
 
 # Comments

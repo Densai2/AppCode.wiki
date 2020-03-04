@@ -18,7 +18,7 @@
 | Poor Structure  | 0  | 4.5  | Good  |
 | Code Not Working  | 0  | 4.5  | Code works fully  |
 
-# Task 4.2/4.3 Distance Converter (4.5)
+# Task 4.4 BMI Class (3.5)
 | Reason| Deductions| Mark| Comment |
 |---|:-:|:-:|:-:
 | Documentation  |  0 |  4.0 | Missing Documentation |

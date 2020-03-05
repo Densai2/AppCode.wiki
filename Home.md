@@ -1,5 +1,5 @@
 # CO453 Applications Programming - Console Apps
-## Danny Grace
+## Daniel Grace
 
 * Task 4.1 - Distance converter.
 * Task 4.2 - Horror story.

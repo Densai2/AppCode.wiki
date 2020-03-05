@@ -6,4 +6,4 @@ This program will take the user's height and weight to then convert them into th
 -----------------------------------------
 ![image](https://user-images.githubusercontent.com/61013618/75978859-51b4bb80-5ed7-11ea-98fc-4edb482671bc.png)
 -----------------------------------------
-## 
+## Test plan

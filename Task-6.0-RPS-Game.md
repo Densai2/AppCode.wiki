@@ -19,3 +19,4 @@ The user will play rock, paper and scissors with the computer. The computer will
 | Win  | Player chooses paper, computer chooses rock        | Win      | Win    | Ok      |
 | Lose | Player chooses paper, computer chooses scissors    | Lose     | Lose   | Ok      |
 # Success Evaluation
+The game works perfectly except when the user types in words instead of numbers. Otherwise, the game works as expected.

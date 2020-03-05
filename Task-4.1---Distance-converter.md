@@ -4,4 +4,5 @@ This program will prompt the user to enter the number of miles and it will conve
 ![image](https://user-images.githubusercontent.com/61013618/75945644-bdc10080-5e92-11ea-90c2-9a46c20a9a7a.png)
 # Class diagram
 ![image](https://user-images.githubusercontent.com/61013618/75945418-19d75500-5e92-11ea-98fc-7469d3eb2f11.png)
-# Test Plan
+# Success Evaluation
+My program can change miles to feet, and feet to miles. Only issue can be when the user enters anything other than digits.

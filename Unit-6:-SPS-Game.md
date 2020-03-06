@@ -9,7 +9,7 @@
 | Code Not Working  | 0  | 4.0  | Works fully |
 # Comment
 Well done, you game largely works, but you needed more screen shots and more testing.
-# Task 6.2 Scoring System  (4.0/5.0)
+# Task 6.2 Scoring System  (3.5/5.0)
 | Reason| Deductions| Mark| Comment |
 |---|:-:|:-:|---|
 | Documentation  |  -1.0 |  4.0 | Good class diagram, poor use case diagram, poor testing |

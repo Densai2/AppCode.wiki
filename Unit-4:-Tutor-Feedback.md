@@ -8,10 +8,20 @@
 | Poor Structure  | 0  | 5.0  | Good  |
 | Code Not Working  | 0  | 5.0  | Code works fully  |
 
-# Task 4.2/4.3 Horror Storey (5/5)
+# Task 4.2 Horror Storey (5/5)
 | Reason| Deductions| Mark| Comment |
 |---|:-:|:-:|:-:
 | Documentation  |  0 |  5.0 | Good Screen shots |
+| Block Comments  |  0 |  5.0  | Good |
+| Poor Names  | 0  | 5.0   |  Good Naming |
+| Poor Layout  | 0  | 5.0  | Excellent Layout  |
+| Poor Structure  | 0  | 5.0  | Good  |
+| Code Not Working  | 0  | 5.0  | Code works fully  |
+
+# Task 4.3 Horror Storey (5/5)
+| Reason| Deductions| Mark| Comment |
+|---|:-:|:-:|:-:
+| Documentation  |  0 |  5.0 | Poor use case and class diagram |
 | Block Comments  |  0 |  5.0  | Good |
 | Poor Names  | 0  | 5.0   |  Good Naming |
 | Poor Layout  | 0  | 5.0  | Excellent Layout  |

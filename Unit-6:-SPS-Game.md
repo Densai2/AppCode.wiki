@@ -1,18 +1,18 @@
 # Task 6.1  (4.0/5.0)
 | Reason| Deductions| Mark| Comment |
 |---|:-:|:-:|---|
-| Documentation  |  0 |  5.0 | Excellent screen shots |
-| Block Comments  |  0 |  5.0 | Good commenting |
-| Poor Names  | 0  | 5.0   |  Good Naming |
-| Poor Layout  | -0.5  | 4.5  | Some poor indentation in controller  |
-| Poor Structure  | 0  | 4.5  | Good |
-| Code Not Working  | -0.5  | 4.0  | The last message wrong |
+| Documentation  |  -0.5 |  4.5 | Only one screen shot |
+| Block Comments  |  -0.5 |  4.0 | RunGame missing comment |
+| Poor Names  | 0  | 4.0   |  Good Naming |
+| Poor Layout  | 0  | 4.0  | Good  |
+| Poor Structure  | 0  | 4.0  | Good |
+| Code Not Working  | 0  | 4.0  | Works fully |
 # Comment
 Well done, you game largely works, but some poor layout of code in the controller.
 # Task 6.2 Scoring System  (4.0/5.0)
 | Reason| Deductions| Mark| Comment |
 |---|:-:|:-:|---|
-| Documentation  |  -1.0 |  3.5 | Good class diagram, poor use case, poor testing|
+| Documentation  |  -0.5 |  4.5 | Good class diagram, poor use case diagram, good testing |
 | Block Comments  |  0 |  4.0 | Good commenting |
 | Poor Names  | 0  | 4.0   |  Good Naming |
 | Poor Layout  | -0.5  | 3.5  | Some poor indentation in controller  |
